@@ -5,7 +5,7 @@
 <p align="center"><b>Menu circular e barra flutuante em estilo Windows 11 Fluent para o OneNote.</b><br>
 Para Windows 10/11 e OneNote (Microsoft 365). Funciona com qualquer mesa digitalizadora, monitor com caneta (Windows Ink) ou rato.</p>
 
-<p align="center"><img src="imagens/bolhas_colorido.png" width="320" alt="O menu do OneWheel"></p>
+<p align="center"><img src="imagens/bolhas_fluent.png" width="340" alt="O menu Windows 11 Fluent do OneWheel 2.0"></p>
 
 ## Descarregar e instalar
 
