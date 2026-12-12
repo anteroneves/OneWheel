@@ -2,6 +2,12 @@
 
 <h1 align="center">OneWheel 2.0</h1>
 
+<p align="center">
+  <a href="https://github.com/anteroneves/OneWheel/releases/latest"><img src="https://img.shields.io/github/v/release/anteroneves/OneWheel?label=Vers%C3%A3o&color=0067C0&style=for-the-badge" alt="Versão atual"></a>
+  <a href="https://github.com/anteroneves/OneWheel/releases"><img src="https://img.shields.io/github/downloads/anteroneves/OneWheel/total?label=Descargas&color=1e9e3a&style=for-the-badge" alt="Total de descargas"></a>
+  <a href="https://github.com/anteroneves/OneWheel/releases/latest"><img src="https://img.shields.io/github/downloads/anteroneves/OneWheel/latest/total?label=%C3%9Altima%20vers%C3%A3o&color=6366f1&style=for-the-badge" alt="Descargas da última versão"></a>
+</p>
+
 <p align="center"><b>Menu circular e barra flutuante em estilo Windows 11 Fluent para o OneNote.</b><br>
 Para Windows 10/11 e OneNote (Microsoft 365). Funciona com qualquer mesa digitalizadora, monitor com caneta (Windows Ink) ou rato.</p>
 
